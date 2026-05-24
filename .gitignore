@@ -1,0 +1,20 @@
+## Build outputs
+**/bin/
+**/obj/
+
+## IDE / editor
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Test artifacts
+**/TestResults/
+*.coverage
+*.coveragexml
+
+## OS
+.DS_Store
+Thumbs.db
